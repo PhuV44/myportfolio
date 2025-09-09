@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Phuririn Narapattaveebhorn's Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fef2f6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ff7fa9;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            color: white;
+            font-size: 40px;
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color: #ff3d6e;
+            padding: 12px 0;
+            margin-top: 20px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin: 0 15px;
+            border-radius: 5px;
+            font-size: 20px;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            background-color: #f07c9b;
+        }
+
+        section {
+            padding: 60px 20px;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.6s, transform 0.6s;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .about, .experience, .skills, .testimonials, .contact {
+            margin-bottom: 60px;
+        }
+
+        .profile-image {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .accordion {
+            background-color: #ffb2d9;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: 600;
+            text-align: left;
+            transition: background-color 0.3s ease;
+        }
+
+        .accordion:hover {
+            background-color: #f07c9b;
+        }
+
+        .panel {
+            padding: 10px;
+            display: none;
+            background-color: #f1c5d1;
+            border-left: 5px solid #ff3d6e;
+            margin-top: 5px;
+        }
+
+        .progress-bar {
+            background-color: #e0e0e0;
+            border-radius: 5px;
+            height: 20px;
+            margin-bottom: 15px;
+        }
+
+        .progress {
+            background-color: #ff3d6e;
+            height: 100%;
+            border-radius: 5px;
+        }
+
+        .social-links a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #ff3d6e;
+            font-weight: 600;
+        }
+
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+
+        .testimonial {
+            background-color: #f1c5d1;
+            padding: 20px;
+            border-left: 5px solid #ff3d6e;
+            margin-bottom: 20px;
+        }
+
+        .testimonial cite {
+            font-style: italic;
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #ff7fa9;
+            padding: 20px;
+            color: white;
+        }
+
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+            z-index: 999;
+            width: 80%;
+            max-width: 500px;
+        }
+
+        .popup .close {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 20px;
+            cursor: pointer;
+            color: #ff3d6e;
+        }
+
+        .animated-button {
+            background-color: #ff3d6e;
+            padding: 12px 25px;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .animated-button:hover {
+            transform: scale(1.1);
+            background-color: #f07c9b;
+        }
+
+        #map {
+            height: 300px;
+            width: 100%;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Phuririn Narapattaveebhorn's Portfolio</h1>
+        <p>A Future Business Leader with Creative and Analytical Skills</p>
+    </header>
+
+    <div class="navbar">
+        <a href="#about">About Me</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <img src="profile.jpg" alt="Profile Picture" class="profile-image" />
+        <p>Hi! My name is Phuririn Narapattaveebhorn, and I am 15 years old. I was born on March 24, 2010, and I am a female student. I am currently studying at Chindamanee School, and I previously attended Suan Kulab Wittayalai Thonburi (Suan Kulab International Program). I aspire to study Business Administration at Chulalongkorn Business School (CBS) to explore the world of international business and leadership.</p>
+        <p>I am passionate about learning new skills, improving my communication abilities, and enhancing my problem-solving techniques to thrive in the global business environment.</p>
+    </section>
+
+    <section id="experience" class="experience">
+        <h2>My Experience</h2>
+        <div class="accordion">Leadership in School Projects</div>
+        <div class="panel">
+            <p>Led a team of 5 in organizing a business simulation for the school. We created a model company and competed with other teams, developing key skills in leadership, strategy, and teamwork.</p>
+        </div>
+        <div class="accordion">Internship at XYZ Company</div>
+        <div class="panel">
+            <p>Assisted in data analysis and marketing strategies for the company. I helped create reports using Microsoft Excel and contributed to online marketing campaigns.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="accordion">HTML & CSS</div>
+        <div class="panel">
+            <div class="progress-bar">
+                <div class="progress" style="width: 80%"></div>
+            </div>
+            <p>Experience in building responsive websites and working with HTML5, CSS3, and frameworks like Bootstrap.</p>
+        </div>
+        <div class="accordion">JavaScript</div>
+        <div class="panel">
+            <div class="progress-bar">
+                <div class="progress" style="width: 60%"></div>
+            </div>
+            <p>Proficient in JavaScript for dynamic web applications and DOM manipulation.</p>
+        </div>
+        <div class="accordion">Leadership</div>
+        <div class="panel">
+            <div class="progress-bar">
+                <div class="progress" style="width: 90%"></div>
+            </div>
+            <p>Led multiple teams and projects, focusing on goal setting, team coordination, and conflict resolution.</p>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <h2>What Others Say</h2>
+        <div class="accordion">Mr. Smith - Teacher</div>
+        <div class="panel">
+            <p>"Phuririn is a natural leader who always goes above and beyond. She's been a great asset to our team projects."</p>
+        </div>
+        <div class="accordion">Mrs. Johnson - Mentor</div>
+        <div class="panel">
+            <p>"Her communication skills are outstanding, and she approaches challenges with a creative and strategic mindset."</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <button class="animated-button" onclick="showPopup()">Email Me</button>
+        <div class="social-links">
+            <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+            <a href="https://www.github.com" target="_blank">GitHub</a>
+        </div>
+        <div id="map"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Phuririn Narapattaveebhorn. All rights reserved.</p>
+    </footer>
+
+    <!-- Popup Email Form -->
+    <div class="popup" id="popup">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <h3>Contact Me</h3>
+        <p>Email: phuririn.email@example.com</p>
+    </div>
+
+    <script>
+        // Toggle Accordion
+        var acc = document.getElementsByClassName("accordion");
+        for (let i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var panel = this.nextElementSibling;
+                if (panel.style.display === "block") {
+                    panel.style.display = "none";
+                } else {
+                    panel.style.display = "block";
+                }
+            });
+        }
+
+        // Show Popup
+        function showPopup() {
+            document.getElementById('popup').style.display = 'block';
+        }
+
+        // Close Popup
+        function closePopup() {
+            document.getElementById('popup').style.display = 'none';
+        }
+
+        // Google Maps
+        function initMap() {
+            const myLocation = { lat: 13.736717, lng: 100.523186 };
+            const map = new google.maps.Map(document.getElementById("map"), {
+                zoom: 15,
+                center: myLocation,
+            });
+            new google.maps.Marker({
+                position: myLocation,
+                map: map,
+            });
+        }
+
+        // Scroll Animation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                if (window.scrollY + window.innerHeight >= section.offsetTop + 50) {
+                    section.classList.add('visible');
+                }
+            });
+        });
+    </script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+</body>
+</html>
